@@ -1,7 +1,13 @@
 {
   "expo": {
     "name": "ServiceConnect",
-    "slug": "ServiceConnect",
+    "slug": "serviceconnect",
+    "scheme": "serviceconnect",
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-secure-store"
+    ],
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
