@@ -12,13 +12,14 @@ import {
 } from 'react-native';
 
 import { useState, useCallback } from 'react';
-import { useFocusEffect } from 'expo-router';
+import { useFocusEffect , useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 
 import API from '../../src/services/api';
 import COLORS from '../../src/constants/colors';
 
 export default function BookingsScreen() {
+    const router=useRouter()
     const [bookings, setBookings] = useState([]);
     const [loading, setLoading] = useState(true);
     const [refreshing, setRefreshing] = useState(false);
@@ -382,23 +383,26 @@ export default function BookingsScreen() {
 
     return (
         <View style={styles.container}>
-            <View style={styles.header}>
-                <View>
-                    <Text style={styles.heading}>My Bookings</Text>
-                    <Text style={styles.subtitle}>
-                        Track and manage your services
-                    </Text>
-                </View>
+   <View style={styles.header}>
+    <Pressable
+        style={styles.backButton}
+        onPress={() => router.replace('/(tabs)/home')}
+    >
+        <Ionicons name="arrow-back" size={22} color="#0F172A" />
+    </Pressable>
 
-                <View style={styles.countBadge}>
-                    <Ionicons
-                        name="receipt-outline"
-                        size={20}
-                        color="#2563EB"
-                    />
-                    <Text style={styles.countText}>{bookings.length}</Text>
-                </View>
-            </View>
+    <View style={styles.headerTitle}>
+        <Text style={styles.heading}>My Bookings</Text>
+        <Text style={styles.subtitle}>
+            Track and manage your services
+        </Text>
+    </View>
+
+    <View style={styles.countBadge}>
+        <Ionicons name="receipt-outline" size={20} color="#2563EB" />
+        <Text style={styles.countText}>{bookings.length}</Text>
+    </View>
+</View>
 
             {error ? (
                 <View style={styles.center}>
@@ -477,6 +481,19 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         marginBottom: 20
     },
+    backButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 12,
+    backgroundColor: '#FFFFFF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: 10
+},
+
+headerTitle: {
+    flex: 1
+},
 
     heading: {
         fontSize: 27,

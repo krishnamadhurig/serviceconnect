@@ -347,7 +347,8 @@ const styles = StyleSheet.create({
         borderColor: '#CBD5E1',
         borderRadius: 8,
         padding: 13,
-        fontSize: 15
+        fontSize: 15,
+        color:'#E293B'
     },
 
     description: {

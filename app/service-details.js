@@ -48,18 +48,17 @@ export default function ServiceDetailsScreen() {
                 showsVerticalScrollIndicator={false}
                 contentContainerStyle={styles.scrollContent}
             >
-                {/* Header */}
-                <Pressable
-                    style={styles.backButton}
-                    onPress={() => router.back()}
-                >
-                    <Ionicons
-                        name="arrow-back"
-                        size={22}
-                        color="#0F172A"
-                    />
-                    <Text style={styles.backText}>Back</Text>
-                </Pressable>
+         {/* Header */}
+<Pressable
+    style={styles.backButton}
+    onPress={() => router.back()}
+>
+    <Ionicons
+        name="arrow-back"
+        size={22}
+        color="#0F172A"
+    />
+</Pressable>
 
                 {/* Service Banner */}
                 <View style={styles.banner}>
@@ -202,24 +201,17 @@ const styles = StyleSheet.create({
         paddingBottom: 25
     },
 
-    backButton: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        alignSelf: 'flex-start',
-        marginTop: 28,
-        marginBottom: 18,
-        backgroundColor: '#FFFFFF',
-        paddingHorizontal: 13,
-        paddingVertical: 10,
-        borderRadius: 11
-    },
-
-    backText: {
-        fontSize: 14,
-        fontWeight: '700',
-        color: '#0F172A',
-        marginLeft: 7
-    },
+  backButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 12,
+    backgroundColor: '#FFFFFF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginTop: 28,
+    marginBottom: 18
+},
+ 
 
     banner: {
         backgroundColor: '#1D4ED8',

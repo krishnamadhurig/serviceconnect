@@ -278,8 +278,7 @@ export default function NotificationsScreen() {
                         style={styles.backButton}
                         onPress={() => router.back()}
                     >
-                        <Ionicons name="arrow-back" size={18} color="#2563EB" />
-                        <Text style={styles.backButtonText}>Dashboard</Text>
+                        <Ionicons name="arrow-back" size={22} color="#0F172A" />
                     </Pressable>
                 </View>
 
@@ -649,22 +648,15 @@ const styles = StyleSheet.create({
         lineHeight: 20,
         marginTop: 7
     },
-    backButton: {
-    flexDirection: 'row',
+ backButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 12,
+    backgroundColor: '#FFFFFF',
+    justifyContent: 'center',
     alignItems: 'center',
-    alignSelf: 'flex-start',
-    backgroundColor: '#DBEAFE',
-    paddingHorizontal: 12,
-    paddingVertical: 9,
-    borderRadius: 10,
     marginTop: 12
 },
 
-backButtonText: {
-    color: '#2563EB',
-    fontSize: 13,
-    fontWeight: '600',
-    marginLeft: 6
-},
 
 });

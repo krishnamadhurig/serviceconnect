@@ -187,7 +187,8 @@ export default function ProviderBookingsScreen() {
             showsVerticalScrollIndicator={false}
         >
 
-            {/* Header */}
+            
+
 {/* Header */}
 <View style={styles.header}>
     <View style={{ flex: 1 }}>
@@ -201,13 +202,15 @@ export default function ProviderBookingsScreen() {
                 : 'Manage your customer appointments'}
         </Text>
 
-        {/* Back to Dashboard */}
         <Pressable
             style={styles.backButton}
             onPress={() => router.back()}
         >
-            <Ionicons name="arrow-back" size={18} color="#2563EB" />
-            <Text style={styles.backButtonText}>Dashboard</Text>
+            <Ionicons
+                name="arrow-back"
+                size={22}
+                color="#0F172A"
+            />
         </Pressable>
     </View>
 
@@ -769,20 +772,14 @@ const styles = StyleSheet.create({
         height: 25
     },
 backButton: {
-    flexDirection: 'row',
+    width: 40,
+    height: 40,
+    borderRadius: 12,
+    backgroundColor: '#FFFFFF',
+    justifyContent: 'center',
     alignItems: 'center',
-    alignSelf: 'flex-start',
-    backgroundColor: '#DBEAFE',
-    paddingHorizontal: 12,
-    paddingVertical: 10,
-    borderRadius: 10,
     marginTop: 12
 },
 
-backButtonText: {
-    color: '#2563EB',
-    fontSize: 13,
-    fontWeight: '600',
-    marginLeft: 6
-},
+
 });

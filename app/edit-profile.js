@@ -13,6 +13,7 @@ import {
 } from 'react-native';
 
 import { useRouter } from 'expo-router';
+import { Ionicons } from '@expo/vector-icons';
 
 import COLORS from '../src/constants/colors';
 import API from '../src/services/api';
@@ -190,6 +191,13 @@ export default function EditProfileScreen() {
             keyboardShouldPersistTaps="handled"
         >
 
+            <Pressable
+                style={styles.backButton}
+                onPress={() => router.back()}
+            >
+                <Ionicons name="arrow-back" size={22} color={COLORS.text} />
+            </Pressable>
+
             <Text style={styles.title}>
                 Edit Profile
             </Text>
@@ -287,6 +295,15 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         padding: 20
     },
+    backButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 12,
+    backgroundColor: '#FFFFFF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 15
+},
 
     title: {
         fontSize: 26,

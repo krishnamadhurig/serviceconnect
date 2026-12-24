@@ -146,20 +146,25 @@ export default function ProfileScreen() {
             showsVerticalScrollIndicator={false}
         >
 
-            {/* Header */}
-            <View style={styles.header}>
-                <Text style={styles.title}>My Profile</Text>
-                <Text style={styles.subtitle}>
-                    Manage your personal information
-                </Text>
-                <Pressable
-    style={styles.backButton}
-    onPress={() => router.back()}
->
-    <Ionicons name="arrow-back" size={18} color="#2563EB" />
-    <Text style={styles.backButtonText}>Dashboard</Text>
-</Pressable>
-            </View>
+          {/* Header */}
+<View style={styles.header}>
+    <Pressable
+        style={styles.backButton}
+        onPress={() => router.back()}
+    >
+        <Ionicons
+            name="arrow-back"
+            size={22}
+            color="#0F172A"
+        />
+    </Pressable>
+
+    <Text style={styles.title}>My Profile</Text>
+
+    <Text style={styles.subtitle}>
+        Manage your personal information
+    </Text>
+</View>
 
             {user && (
                 <>
@@ -654,22 +659,15 @@ const styles = StyleSheet.create({
     bottomSpace: {
         height: 25
     },
-    backButton: {
-    flexDirection: 'row',
+backButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 12,
+    backgroundColor: '#FFFFFF',
+    justifyContent: 'center',
     alignItems: 'center',
-    alignSelf: 'flex-start',
-    backgroundColor: '#DBEAFE',
-    paddingHorizontal: 12,
-    paddingVertical: 9,
-    borderRadius: 10,
-    marginTop: 12
+    marginBottom: 15
 },
 
-backButtonText: {
-    color: '#2563EB',
-    fontSize: 13,
-    fontWeight: '600',
-    marginLeft: 6
-},
 
 });

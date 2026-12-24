@@ -98,6 +98,7 @@ export default function LoginScreen() {
             <TextInput
                 style={styles.input}
                 placeholder="Enter your email"
+                placeholderTextColor="#64748B"
                 value={email}
                 onChangeText={setEmail}
                 keyboardType="email-address"
@@ -105,12 +106,16 @@ export default function LoginScreen() {
             />
 
             <TextInput
-                style={styles.input}
-                placeholder="Enter your password"
-                value={password}
-                onChangeText={setPassword}
-                secureTextEntry
-            />
+    style={styles.input}
+    placeholder="Enter your password"
+    placeholderTextColor="#64748B"
+    selectionColor="#2563EB"
+    cursorColor="#2563EB"
+    value={password}
+    onChangeText={setPassword}
+    secureTextEntry
+    underlineColorAndroid="transparent"
+/>
 
             <Pressable
                 style={[styles.button, isLoading && { opacity: 0.5 }]} 
@@ -156,7 +161,9 @@ const styles = StyleSheet.create({
         borderRadius: 10,
         padding: 14,
         marginBottom: 16,
-        fontSize: 16
+        fontSize: 16,
+        color: '#1E293B',
+        backgroundColor: '#FFFFFF'
     },
 
     button: {
